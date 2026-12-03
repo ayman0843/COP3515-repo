@@ -1,0 +1,6 @@
+Should "Display Reservation" be a third menu option? Scenario 3 uses it, but the menus in Scenarios 1 and 2 only list Check In and Cancel.
+Does a new reservation always start as Reserved, or can the employee enter a reservation that is already Checked In or Cancelled? Since nothing is saved between runs, this affects whether the other statuses ever appear.
+Which status changes are allowed? For example, can a checked-in guest's reservation be cancelled, or a cancelled reservation be checked in? What message should appear when an action isn't allowed?
+Checked Out is a required status, but check-out processing is out of scope. How should a reservation reach that status, or should it only exist for future use?
+Is there a required format for reservation numbers (such as "R-" plus four digits)? Should the program reject entries that don't match?
+Are room numbers always numeric, or can they include letters (for example "315A" or a suite name)? Is there a valid range?

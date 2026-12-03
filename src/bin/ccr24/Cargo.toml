@@ -1,0 +1,6 @@
+[package]
+name = "seaside_reservation"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
