@@ -1,0 +1,4 @@
+1001,Smith,John,40,25.50
+1002,Doe,Jane,45,30.00
+1003,Williams,David,38,22.00
+1004,Brown,Sarah,50,35.50

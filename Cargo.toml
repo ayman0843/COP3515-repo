@@ -1,6 +1,12 @@
+<<<<<<< HEAD
 [package]
 name = "workspace"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+=======
+[workspace]
+resolver = "3"
+members = ["rust/hello_world"]
+>>>>>>> e4271f8 (update)
